@@ -137,7 +137,7 @@ export default function Layout() {
               <span className="font-semibold">Shënime Takimesh</span>
               <UserPicker users={users.data} userId={userId} onChange={switchUser} className="max-w-40" />
             </div>
-            <NavLinks userId={userId} counts={counts} className="flex gap-1 overflow-x-auto" />
+            <NavLinks userId={userId} counts={counts} className="flex flex-wrap gap-1" />
           </header>
           <main className="min-w-0 flex-1">
             <Outlet />

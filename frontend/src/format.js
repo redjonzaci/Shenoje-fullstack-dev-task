@@ -1,7 +1,15 @@
-const dateFormat = new Intl.DateTimeFormat('sq', { day: 'numeric', month: 'long', year: 'numeric' });
+// Browsers do not reliably ship Albanian month names through Intl, so they are listed here.
+const MONTHS = [
+  'janar', 'shkurt', 'mars', 'prill', 'maj', 'qershor',
+  'korrik', 'gusht', 'shtator', 'tetor', 'nëntor', 'dhjetor',
+];
+
 const timeFormat = new Intl.DateTimeFormat('sq', { hour: '2-digit', minute: '2-digit' });
 
-export const formatDate = (iso) => dateFormat.format(new Date(iso));
+export function formatDate(iso) {
+  const d = new Date(iso);
+  return `${d.getDate()} ${MONTHS[d.getMonth()]} ${d.getFullYear()}`;
+}
 export const formatTime = (iso) => timeFormat.format(new Date(iso));
 export const formatMinutes = (seconds) => `${Math.max(1, Math.round(seconds / 60))} min`;
 
