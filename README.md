@@ -1,12 +1,12 @@
 # Full-Stack Take-Home: Shënime Takimesh
 
-Si kandidat i përzgjedhur për rolin e fullstack developer, faza e rradhës përfshin një task të shkurtër teknik. Task-u vijon më poshtë:
+Si kandidat i përzgjedhur për rolin e fullstack developer, faza e radhës përfshin një task të shkurtër teknik. Task-u vijon më poshtë:
 
-Do të zhvilloni një web app local, duke përdorur **React** dhe **TailwindCSS** për sa i përket pjesës se frontend, dhe **Node.js** me **Express** për zhvillimin e backendint. Databaza është në Postgress dhe arkitektura e saj është e ndërtuar dhe mbushur me të dhëna test. Kjo strukturë është xha e ndërtuar ndaj nuk është e nevojshme të beni set-up libraritë. Nëse preferoni frameworks apo librari të tjera zhvillimi jeni të lirë ti përdorni.
+Do të zhvilloni një web app local, duke përdorur **React** dhe **TailwindCSS** për sa i përket pjesës së frontend-it, dhe **Node.js** me **Express** për zhvillimin e backend-it. Databaza është në Postgres dhe arkitektura e saj është e ndërtuar dhe mbushur me të dhëna test. Kjo strukturë është tashmë e ndërtuar, ndaj nuk është e nevojshme të bëni set-up libraritë. Nëse preferoni frameworks apo librari të tjera zhvillimi, jeni të lirë ti përdorni.
 
-- **Time box:** Ky task nuk duhet të zgjasi më shumë se 5-6 orë
-- **Deadline:** Duke qenë periudhë festive, dhe duke ditur që shumica e kandidatëve kanë impenjimet e tyre, afati përfundimtar i dorëzimit është data **20 Dhjetor**, duke lënë kohë të bollshme për zhvillimin.
-- **AI tools:** Përdorimi i inteligjencës artificiale është e lejuar, ama kandidatët mund të pyeten mbi llogjikën e zhvillimt të përdorur.
+- **Time box:** Ky task nuk duhet të zgjasë më shumë se 5-6 orë.
+- **Deadline:** Duke qenë periudhë festive, dhe duke ditur që shumica e kandidatëve kanë angazhimet e tyre, afati përfundimtar i dorëzimit është data **20 Dhjetor**, duke lënë kohë të bollshme për zhvillimin.
+- **AI tools:** Përdorimi i inteligjencës artificiale është i lejuar, por kandidatët mund të pyeten mbi logjikën e zhvillimit të përdorur.
 
 ---
 //Setup and requirements are written in english for ease of understanding and implementation for those using AI agents//
