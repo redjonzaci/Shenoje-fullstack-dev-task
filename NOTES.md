@@ -62,3 +62,17 @@ No library was added to the backend. Express, `pg` and `zod` were already there.
 ## Time spent
 
 About 7 minutes of wall-clock time, measured with the machine clock from the start of the build (14:00:20 UTC) to the last verification step (14:07:45 UTC). This is the implementation session only. It does not include the planning conversation before it, and it is not focused effort, so read it as an upper bound on hands-on time rather than a measure of skill.
+
+## AI assistance
+
+I used two chat sessions: one to plan and build the entire thing, and another to understand what was built (i am still using this one).
+
+### Prompts used (to give some insight into my way of thinking)
+
+- implement section 3 (Requirements) of @README.md, including the optional subsection, and point 2 in section 4, by adding the required information in a top-level NOTES.md. Prioritize what they look at in section 5 (How we'll review it).
+
+- does the plan cover all of what is looked at by the reviewers?
+
+- add commit history, close the status-code hole and another question i have is: can you run code that checks the time when i say to build the plan and when the plan is finished building to use the difference as an estimate of the time it took?
+
+- what happens if there are more than 2 billion notes?
