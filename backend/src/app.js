@@ -55,6 +55,7 @@ app.use('/api', (_req, res) => {
 });
 
 app.use((err, _req, res, next) => {
+  // http://expressjs.com/en/5x/guide/error-handling/#the-default-error-handler
   if (res.headersSent) return next(err);
   if (err?.type === 'entity.parse.failed' || (err instanceof SyntaxError && err.status === 400)) {
     return sendError(res, 400, 'Kërkesa nuk është JSON i vlefshëm.');
