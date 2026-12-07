@@ -58,7 +58,7 @@ app.use((err, _req, res, next) => {
   // http://expressjs.com/en/5x/guide/error-handling/#the-default-error-handler
   if (res.headersSent) return next(err);
   // https://expressjs.com/en/resources/middleware/body-parser/#errors
-  if (err?.type === 'entity.parse.failed' || (err instanceof SyntaxError && err.status === 400)) {
+  if (err?.type === 'entity.parse.failed') {
     return sendError(res, 400, 'Kërkesa nuk është JSON i vlefshëm.');
   }
   if (err?.type === 'entity.too.large') {
