@@ -76,3 +76,7 @@ I used two chat sessions: one to plan and build the entire thing, and another to
 - add commit history, close the status-code hole and another question i have is: can you run code that checks the time when i say to build the plan and when the plan is finished building to use the difference as an estimate of the time it took?
 
 - what happens if there are more than 2 billion notes?
+
+# Questions
+
+- why JavaScript and not TypeScript? i guess it wasn't worth it for a task, but i was thinking of this in a couple of places where you have to read all the code to know the type.
